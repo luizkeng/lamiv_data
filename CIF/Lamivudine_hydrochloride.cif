@@ -1,0 +1,68 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC 
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge 
+# Structural Database, then it will include bibliographic, chemical, 
+# crystal, experimental, refinement or atomic coordinate data resulting 
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_LamHCl_LT
+_symmetry_cell_setting           monoclinic
+_symmetry_space_group_name_H-M   'P 21'
+_symmetry_Int_Tables_number      4
+_space_group_name_Hall           'P 2yb'
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+_cell_length_a                   5.6520(3)
+_cell_length_b                   11.9240(6)
+_cell_length_c                   8.3220(6)
+_cell_angle_alpha                90.00
+_cell_angle_beta                 104.760(3)
+_cell_angle_gamma                90.00
+_cell_volume                     542.349
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+S3' S 0.5520(2) 0.09286(10) -0.13803(13)
+O1' O 0.9296(5) 0.1142(3) 0.1186(4)
+O2 O 0.4863(6) 0.3053(3) 0.3145(4)
+O5' O 0.9396(7) -0.0729(3) -0.2272(4)
+N1 N 0.6139(7) 0.1329(3) 0.2566(5)
+N4 N 0.1662(7) 0.0020(3) 0.5181(5)
+C4 C 0.3199(8) 0.0394(4) 0.4368(5)
+C5 C 0.4586(9) -0.0297(4) 0.3577(6)
+H5 H 0.4506 -0.1073 0.3649
+N3 N 0.3522(7) 0.1527(3) 0.4275(5)
+C2 C 0.4853(9) 0.2030(4) 0.3338(6)
+C4' C 0.8785(8) 0.0782(4) -0.0525(5)
+H4' H 0.9637 0.1280 -0.1130
+C6 C 0.6026(8) 0.0190(4) 0.2719(6)
+H6 H 0.6972 -0.0261 0.2215
+C2' C 0.5781(9) 0.2188(4) -0.0188(6)
+H2'x H 0.6435 0.2793 -0.0725
+H2'y H 0.4201 0.2414 -0.0039
+C1' C 0.7527(8) 0.1890(4) 0.1466(6)
+H1' H 0.8324 0.2570 0.2006
+C5' C 0.9703(9) -0.0393(4) -0.0597(6)
+H5'y H 1.1422 -0.0430 -0.0014
+H5'x H 0.8810 -0.0899 -0.0053
+H4Nx H 0.093(9) 0.058(5) 0.572(6)
+H4Ny H 0.120(9) -0.083(5) 0.514(7)
+H3 H 0.251(9) 0.203(4) 0.484(7)
+H5'O H 0.790(11) -0.105(5) -0.257(8)
+Cl1 Cl 1.0226(2) 0.25766(10) 0.62943(14)
+
+#END

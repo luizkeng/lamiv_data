@@ -1,0 +1,10 @@
+&inputgipaw
+        job = 'nmr'
+        prefix = 'lambif_pw_100_222_111'
+        tmp_dir = '/calc/qe/tmp/'
+        diagonalization = 'cg'
+        verbosity = 'high'
+        q_gipaw = 0.01
+        spline_ps = .true.
+        use_nmr_macroscopic_shape = .true.
+/

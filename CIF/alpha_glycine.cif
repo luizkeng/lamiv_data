@@ -1,0 +1,2017 @@
+data_algly20
+_audit_creation_date        04-06-04
+_audit_creation_method CRYSTALS_ver_12.24
+
+_oxford_structure_analysis_title  'Alpha glycine at 2 GPa in P2(1)/n'
+_chemical_name_systematic         'Alpha glycine'
+_chemical_melting_point           ?
+
+_cell_length_a                    4.9669(9)
+_cell_length_b                    11.459(4)
+_cell_length_c                    5.4231(12)
+_cell_angle_alpha                 90
+_cell_angle_beta                  114.916(15)
+_cell_angle_gamma                 90
+_cell_volume                      279.92(13)
+ 
+_symmetry_cell_setting            'Monoclinic' 
+_symmetry_space_group_name_H-M    P21/n    
+_symmetry_space_group_name_Hall   '-P 2yn'
+loop_
+ _symmetry_equiv_pos_as_xyz
+ 'x,y,z'
+ '-x,-y,-z'
+ '-x+1/2,y+1/2,-z+1/2'
+ 'x+1/2,-y+1/2,z+1/2'
+
+loop_
+_atom_type_symbol
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_Cromer_Mann_a1
+_atom_type_scat_Cromer_Mann_b1
+_atom_type_scat_Cromer_Mann_a2
+_atom_type_scat_Cromer_Mann_b2
+_atom_type_scat_Cromer_Mann_a3
+_atom_type_scat_Cromer_Mann_b3
+_atom_type_scat_Cromer_Mann_a4
+_atom_type_scat_Cromer_Mann_b4
+_atom_type_scat_Cromer_Mann_c
+_atom_type_scat_source  
+ C       0.0030   0.0010   2.3100  20.8439   1.0200  10.2075   1.5886   0.5687
+   0.8650  51.6512   0.2156 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ H       0.0000   0.0000   0.4930  10.5109   0.3229  26.1257   0.1402   3.1424
+   0.0408  57.7998   0.0030 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ N       0.0060   0.0030  12.2126   0.0057   3.1322   9.8933   2.0125  28.9975
+   1.1663   0.5826 -11.5290 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ O       0.0100   0.0060   3.0485  13.2771   2.2868   5.7011   1.5463   0.3239
+   0.8670  32.9089   0.2508 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ 
+ 
+_cell_formula_units_Z                    4
+_chemical_formula_sum             'C2 H5 N1 O2'
+_chemical_formula_moiety          'C2 H5 N1 O2'
+_chemical_compound_source                ?
+_chemical_formula_weight             75.07
+ 
+ 
+_cell_measurement_reflns_used          442
+_cell_measurement_theta_min              4
+_cell_measurement_theta_max             23
+_cell_measurement_temperature          293
+ 
+_exptl_crystal_description        'block'      
+_exptl_crystal_colour             'Colourless' 
+_exptl_crystal_size_min           0.15 
+_exptl_crystal_size_mid           0.15 
+_exptl_crystal_size_max           0.15 
+ 
+_exptl_crystal_density_diffrn     1.781 
+_exptl_crystal_density_meas       ? 
+# Non-dispersive F(000): 
+_exptl_crystal_F_000              160 
+_exptl_absorpt_coefficient_mu     0.158 
+ 
+_exptl_absorpt_correction_type    'Empirical and multi-scan' 
+_exptl_absorpt_process_details    'SHADE (Parsons 2004) and SADABS (Siemens, 1996)' 
+_exptl_absorpt_correction_T_min   0.306
+_exptl_absorpt_correction_T_max   1.000
+ 
+ 
+_diffrn_measurement_device_type   'Bruker SMART'                    
+_diffrn_radiation_monochromator   silicon                           
+_diffrn_radiation_type            synchrotron                       
+_diffrn_radiation_wavelength      0.68430                           
+_diffrn_measurement_method        \w                                
+                                                                    
+_computing_data_collection        'SMART (Siemens, 1993)'           
+_computing_data_reduction         'SAINT (Siemens ,1995)'           
+_computing_cell_refinement        'SAINT (Siemens ,1995)'           
+_computing_structure_solution      ?                                
+_computing_structure_refinement   'CRYSTALS (Betteridge et al 2003)'
+_computing_publication_material   'CRYSTALS (Betteridge et al 2003)'
+_computing_molecular_graphics     'CAMERON (Watkin et al 1996)'     
+ 
+_diffrn_standards_interval_time   ? 
+_diffrn_standards_interval_count  ? 
+_diffrn_standards_number          0 
+_diffrn_standards_decay_%         ? 
+ 
+_diffrn_ambient_temperature        293
+_diffrn_ambient_pressure          2
+_diffrn_reflns_number             596 
+_reflns_number_total              103 
+_diffrn_reflns_av_R_equivalents   0.058 
+# Number of reflections with Friedels Law is 103 
+# Number of reflections without Friedels Law is 0 
+# Theoretical number of reflections is about 405 
+ 
+ 
+_diffrn_reflns_theta_min          4.342 
+_diffrn_reflns_theta_max          22.392 
+_diffrn_measured_fraction_theta_max 0.330 
+ 
+_diffrn_reflns_theta_full         16.794 
+_diffrn_measured_fraction_theta_full 0.418 
+ 
+ 
+_diffrn_reflns_limit_h_min        -5 
+_diffrn_reflns_limit_h_max        5 
+_diffrn_reflns_limit_k_min        0 
+_diffrn_reflns_limit_k_max        4 
+_diffrn_reflns_limit_l_min        0 
+_diffrn_reflns_limit_l_max        6 
+_reflns_limit_h_min               -5 
+_reflns_limit_h_max               5 
+_reflns_limit_k_min               0 
+_reflns_limit_k_max               4 
+_reflns_limit_l_min               0 
+_reflns_limit_l_max               6 
+ 
+_atom_sites_solution_primary      'From GLYCIN29' 
+# _atom_sites_solution_secondary  difmap
+_atom_sites_solution_hydrogens    geom
+ 
+_refine_diff_density_min          -0.27 
+_refine_diff_density_max          0.27 
+ 
+ 
+_refine_ls_number_reflns          128 
+_refine_ls_number_restraints      8 
+_refine_ls_number_parameters      22 
+ 
+#_refine_ls_R_factor_ref 0.0875 
+_refine_ls_wR_factor_ref          0.1906 
+_refine_ls_goodness_of_fit_ref    1.1837 
+ 
+#_reflns_number_all 128 
+_refine_ls_R_factor_all           0.0875 
+_refine_ls_wR_factor_all          0.1906 
+ 
+# No actual I/u(I) cutoff was used for refinement. The
+# threshold below is used for "_gt" information ONLY:
+_reflns_threshold_expression      I>2.00u(I)
+_reflns_number_gt                 109 
+_refine_ls_R_factor_gt            0.0771 
+_refine_ls_wR_factor_gt           0.1845 
+ 
+_refine_ls_shift/su_max           0.000030 
+ 
+# choose from: rm (reference molecule of known chirality), 
+# ad (anomolous dispersion - Flack), rmad (rm and ad), 
+# syn (from synthesis), unk (unknown) or . (not applicable). 
+_chemical_absolute_configuration  '.' 
+ 
+ 
+_refine_ls_structure_factor_coef  Fsqd 
+_refine_ls_matrix_type            full
+_refine_ls_hydrogen_treatment     mixed    # none, undef, noref, refall,
+                                           # refxyz, refU, constr or mixed
+_refine_ls_weighting_scheme       calc 
+_refine_ls_weighting_details 
+;
+ p=P(6)*max(Fo^2^,0) + (1-P(6))Fc^2^ 
+ Method = SHELXL 97 (Sheldrick, 1997) 
+ W = 1. / [Sigma^2^(F*)+(P(1)p)^2^+P(2)p+P(4)+P(5)Sin(theta) ] 
+ P(i) are: 
+ 0.816E-01 1.59 0.00 0.00 0.00 0.333 
+;
+ 
+_publ_section_exptl_refinement    # see also _refine_ls_hydrogen 
+; 
+
+H atoms placed geometrically after each cycle 
+
+Checkcif output:
+
+022_ALERT_3_A Ratio Unique / Expected Reflections too Low ....       0.26
+027_ALERT_3_A _diffrn_reflns_theta_full (too) Low ............      16.79 Deg.
+029_ALERT_3_A _diffrn_measured_fraction_theta_full Low .......       0.42
+088_ALERT_3_A Poor Data / Parameter Ratio ....................       5.82
+201_ALERT_2_B Isotropic non-H Atoms in Main Residue(s) .......          5
+210_ALERT_3_B No Anisotropic ADP's Found in CIF ..............          ?
+340_ALERT_3_C Low Bond Precision on C-C bonds (x 1000) Ang ...          9
+911_ALERT_3_B Missing FCF Refl. Between TH(Min) & STH/L=0.6 ..        269
+910_ALERT_3_C Missing FCF Reflections Below TH(Min) ..........          1
+
+All these alerts are issued because of low completeness. This is discussed
+briefly in the text.  High pressure data sets are always have low completeness
+because of shading by the pressure cell.  Restraints were applied to primary
+bond distances and angles, and all atoms were refined with isotropic displacement
+parameters.
+
+023_ALERT_3_B Resolution (too) Low [sin(th)/Lambda < 0.6].....      22.39 Deg.
+
+The resolution cut-off was determined by examining the trend of Rint with
+sin(theta)/lambda.
+
+432_ALERT_2_B Short Inter X...Y Contact  C1     ..  C1      ..       3.02 Ang.
+
+The structure was determined at 6.2 GPa, and intermolecular contacts are 
+expected to be short.
+
+031_ALERT_4_B Refined Extinction Parameter within Range ......       2.17 Sigma
+No action.
+
+732_ALERT_1_C Angle   Calc    117.4(7), Rep    117.5(3) ......       2.33 su-Rat
+              O2   -C1   -C2      1.555   1.555   1.555
+732_ALERT_1_C Angle   Calc    117.4(8), Rep    117.5(3) ......       2.67 su-Rat
+              O1   -C1   -C2      1.555   1.555   1.555
+
+S.u.s were calculated with the full variance-covariance matrix. Note that
+a restraint was applied to this angle.
+
+Crystals refinement and restraint directives:
+
+#LIST     12                                                                    
+BLOCK SCALE X'S, U[ISO] 
+CONT EXTPARAM
+END                                                                             
+#LIST     16                                                                    
+DIST 1.26, 0.01 =  O(1) TO C(1) ,  C(1) TO O(2) 
+DIST 1.53, 0.01 =  C(1) TO C(2) 
+DIST 1.48 , 0.01 =  C(2) TO  N(1) 
+ANGLE 117.25, 0.5 =  O(1) TO C(1) TO C(2) ,  O(2) TO C(1) TO C(2) 
+ANGLE 125.5 , 0.5 = O(1) TO C(1) TO O(2) 
+ANGLE 111.5, 0.5 =  C(1) TO C(2)  TO  N(1) 
+END           
+
+Hydrogen placing (same as Boldyreva's paper):
+
+\EDIT 
+SELECT TYPE NE H
+END
+#HYDROGENS                                                                      
+u[iso] next 1.5
+SERIAL    1
+DISTANCE  0.970000
+H23   C(2) C(1)    N(1)  
+DISTANCE  0.890000
+H33   N(1) C(2)    C(1)  
+END
+\edit
+add 100 h(1,serial) until h(5)
+rename h(102) h(1)
+rename h(101) h(2)
+rename h(103) h(3)
+rename h(104) h(5)
+rename h(105) h(4)
+after n(1)
+move h(1) h(2) h(3) h(4) h(4)
+end                                      
+
+
+;
+ 
+ 
+
+
+
+# Uequiv = arithmetic mean of Ui i.e. Ueqiv = (U1+U2+U3)/3
+
+# Replace last . with number of unfound hydrogen atoms attached to an atom.
+
+# ..._refinement_flags_... 
+# . no refinement constraints           S special position constraint on site
+# G rigid group refinement of site      R riding atom
+# D distance or angle restraint on site T thermal displacement constraints
+# U Uiso or Uij restraint (rigid bond)  P partial occupancy constraint
+
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+_atom_site_adp_type
+_atom_site_refinement_flags_posn
+_atom_site_refinement_flags_adp
+_atom_site_refinement_flags_occupancy
+_atom_site_disorder_assembly
+_atom_site_disorder_group
+_atom_site_attached_hydrogens
+O1 O 1.1613(10) 0.8495(13) -0.1015(10) 0.015(2) 1.0000 Uiso D . . . . . 
+O2 O 0.6973(10) 0.9096(12) -0.2326(10) 0.013(2) 1.0000 Uiso D . . . . . 
+C1 C 0.9389(13) 0.8715(15) -0.0588(11) 0.012(3) 1.0000 Uiso D . . . . . 
+C2 C 0.9624(15) 0.8497(13) 0.2265(13) 0.013(3) 1.0000 Uiso D . . . . . 
+N1 N 0.7225(13) 0.9097(14) 0.2691(13) 0.012(2) 1.0000 Uiso D . . . . . 
+H1 H 0.9492 0.7666 0.2523 0.0196 1.0000 Uiso . . . . . . 
+H2 H 1.1524 0.8786 0.3582 0.0196 1.0000 Uiso . . . . . . 
+H3 H 0.7408 0.8956 0.4371 0.0183 1.0000 Uiso . . . . . . 
+H4 H 0.5473 0.8833 0.1495 0.0183 1.0000 Uiso . . . . . . 
+H5 H 0.7337 0.9862 0.2467 0.0183 1.0000 Uiso . . . . . . 
+
+_refine_ls_extinction_coef 130(60) 
+_refine_ls_extinction_method 
+    'Larson 1970 Crystallographic Computing eq 22'
+_oxford_refine_ls_scale 0.79(3) 
+loop_
+ _geom_bond_atom_site_label_1
+ _geom_bond_site_symmetry_1
+ _geom_bond_atom_site_label_2
+ _geom_bond_site_symmetry_2
+ _geom_bond_distance
+ _geom_bond_publ_flag
+O1 . C1 . 1.246(6)    yes
+O2 . C1 . 1.251(7)    yes
+C1 . C2 . 1.523(7)    yes
+C2 . N1 . 1.476(8)    yes
+C2 . H1 . 0.969    no
+C2 . H2 . 0.971    no
+N1 . H3 . 0.891    no
+N1 . H4 . 0.891    no
+N1 . H5 . 0.890    no
+loop_
+ _geom_angle_atom_site_label_1
+ _geom_angle_site_symmetry_1
+ _geom_angle_atom_site_label_2
+ _geom_angle_site_symmetry_2
+ _geom_angle_atom_site_label_3
+ _geom_angle_site_symmetry_3
+ _geom_angle
+ _geom_angle_publ_flag
+O2 . C1 . O1 . 125.1(3)    yes
+O2 . C1 . C2 . 117.4(3)    yes
+O1 . C1 . C2 . 117.5(3)    yes
+C1 . C2 . N1 . 111.2(4)    yes
+C1 . C2 . H1 . 109.095    no
+N1 . C2 . H1 . 109.076    no
+C1 . C2 . H2 . 109.049    no
+N1 . C2 . H2 . 108.938    no
+H1 . C2 . H2 . 109.468    no
+C2 . N1 . H3 . 109.519    no
+C2 . N1 . H4 . 109.482    no
+H3 . N1 . H4 . 109.328    no
+C2 . N1 . H5 . 109.616    no
+H3 . N1 . H5 . 109.431    no
+H4 . N1 . H5 . 109.452    no
+
+#END
+
+data_algly62
+_audit_creation_date        04-06-04
+_audit_creation_method CRYSTALS_ver_12.24
+
+_oxford_structure_analysis_title  'alpha glycine at 6.2 GPa in P2(1)/n'
+_chemical_name_systematic         'alpha glycine'                      
+_chemical_melting_point           ?
+
+_cell_length_a                    4.8690(7)
+_cell_length_b                    11.139(3)
+_cell_length_c                    5.3777(10)
+_cell_angle_alpha                 90
+_cell_angle_beta                  116.888(11)
+_cell_angle_gamma                 90
+_cell_volume                      260.14(10)
+ 
+_symmetry_cell_setting             'Monoclinic'
+_symmetry_space_group_name_H-M     P21/n        
+_symmetry_space_group_name_Hall    '-P 2yn'    
+loop_
+ _symmetry_equiv_pos_as_xyz
+ 'x,y,z'
+ '-x,-y,-z'
+ '-x+1/2,y+1/2,-z+1/2'
+ 'x+1/2,-y+1/2,z+1/2'
+
+loop_
+_atom_type_symbol
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_Cromer_Mann_a1
+_atom_type_scat_Cromer_Mann_b1
+_atom_type_scat_Cromer_Mann_a2
+_atom_type_scat_Cromer_Mann_b2
+_atom_type_scat_Cromer_Mann_a3
+_atom_type_scat_Cromer_Mann_b3
+_atom_type_scat_Cromer_Mann_a4
+_atom_type_scat_Cromer_Mann_b4
+_atom_type_scat_Cromer_Mann_c
+_atom_type_scat_source  
+ C       0.0030   0.0010   2.3100  20.8439   1.0200  10.2075   1.5886   0.5687
+   0.8650  51.6512   0.2156 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ H       0.0000   0.0000   0.4930  10.5109   0.3229  26.1257   0.1402   3.1424
+   0.0408  57.7998   0.0030 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ N       0.0060   0.0030  12.2126   0.0057   3.1322   9.8933   2.0125  28.9975
+   1.1663   0.5826 -11.5290 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ O       0.0100   0.0060   3.0485  13.2771   2.2868   5.7011   1.5463   0.3239
+   0.8670  32.9089   0.2508 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ 
+ 
+_cell_formula_units_Z                    4
+_chemical_formula_sum             'C2 H5 N1 O2'
+_chemical_formula_moiety          'C2 H5 N1 O2'
+_chemical_compound_source                ?
+_chemical_formula_weight             75.07
+ 
+ 
+_cell_measurement_reflns_used          395
+_cell_measurement_theta_min              4
+_cell_measurement_theta_max             24
+_cell_measurement_temperature          293
+ 
+_exptl_crystal_description        'block' 
+_exptl_crystal_colour             'colourless' 
+_exptl_crystal_size_min           0.15 
+_exptl_crystal_size_mid           0.15 
+_exptl_crystal_size_max           0.15 
+ 
+_exptl_crystal_density_diffrn     1.917 
+_exptl_crystal_density_meas       ? 
+# Non-dispersive F(000): 
+_exptl_crystal_F_000              160 
+_exptl_absorpt_coefficient_mu     0.170 
+ 
+_exptl_absorpt_correction_type    'Empirical and multi-scan '
+_exptl_absorpt_process_details    'SHADE (Parsons, 2004) & SADABS (Siemens, 1996)'
+_exptl_absorpt_correction_T_min   0.556                   
+_exptl_absorpt_correction_T_max   1.000                   
+
+ 
+_diffrn_measurement_device_type   'Bruker SMART'                     
+_diffrn_radiation_monochromator   'silicon'                          
+_diffrn_radiation_type             synchrotron                       
+_diffrn_radiation_wavelength       0.68430                           
+_diffrn_measurement_method        \w                                 
+                                                                     
+_computing_data_collection        'SMART (Siemens, 1993)'            
+_computing_data_reduction         'SAINT (Siemens ,1995)'            
+_computing_cell_refinement        'SAINT (Siemens ,1995)'            
+_computing_structure_solution     ?      
+_computing_structure_refinement   'CRYSTALS (Betteridge et al 2003)'  
+_computing_publication_material   'CRYSTALS (Betteridge et al 2003)'  
+_computing_molecular_graphics     'CAMERON (Watkin et al 1996)'      
+ 
+_diffrn_standards_interval_time   ? 
+_diffrn_standards_interval_count  ? 
+_diffrn_standards_number          0 
+_diffrn_standards_decay_%         ? 
+ 
+_diffrn_ambient_temperature        293
+_diffrn_ambient_pressure         62
+_diffrn_reflns_number             574 
+_reflns_number_total              112 
+_diffrn_reflns_av_R_equivalents   0.052 
+# Number of reflections with Friedels Law is 112 
+# Number of reflections without Friedels Law is 0 
+# Theoretical number of reflections is about 472 
+ 
+ 
+_diffrn_reflns_theta_min          4.454 
+_diffrn_reflns_theta_max          24.261 
+_diffrn_measured_fraction_theta_max 0.324 
+ 
+_diffrn_reflns_theta_full         18.196 
+_diffrn_measured_fraction_theta_full 0.410 
+ 
+ 
+_diffrn_reflns_limit_h_min        -6 
+_diffrn_reflns_limit_h_max        5 
+_diffrn_reflns_limit_k_min        0 
+_diffrn_reflns_limit_k_max        4 
+_diffrn_reflns_limit_l_min        0 
+_diffrn_reflns_limit_l_max        6 
+_reflns_limit_h_min               -5 
+_reflns_limit_h_max               5 
+_reflns_limit_k_min               0 
+_reflns_limit_k_max               4 
+_reflns_limit_l_min               0 
+_reflns_limit_l_max               6 
+ 
+_oxford_diffrn_Wilson_B_factor    0.38 
+_oxford_diffrn_Wilson_scale       2.91 
+ 
+_atom_sites_solution_primary      'From GLYCIN29'
+# _atom_sites_solution_secondary  difmap
+_atom_sites_solution_hydrogens    geom
+ 
+_refine_diff_density_min          -0.23 
+_refine_diff_density_max          0.20 
+ 
+ 
+_refine_ls_number_reflns          149 
+_refine_ls_number_restraints      8 
+_refine_ls_number_parameters      21 
+ 
+#_refine_ls_R_factor_ref 0.0852 
+_refine_ls_wR_factor_ref          0.1897 
+_refine_ls_goodness_of_fit_ref    1.0905 
+ 
+#_reflns_number_all 149 
+_refine_ls_R_factor_all           0.0852 
+_refine_ls_wR_factor_all          0.1897 
+ 
+# No actual I/u(I) cutoff was used for refinement. The
+# threshold below is used for "_gt" information ONLY:
+_reflns_threshold_expression      I>2.00u(I)
+_reflns_number_gt                 116 
+_refine_ls_R_factor_gt            0.0685 
+_refine_ls_wR_factor_gt           0.1779 
+ 
+_refine_ls_shift/su_max           0.000026 
+ 
+# choose from: rm (reference molecule of known chirality), 
+# ad (anomolous dispersion - Flack), rmad (rm and ad), 
+# syn (from synthesis), unk (unknown) or . (not applicable). 
+_chemical_absolute_configuration  '.' 
+ 
+ 
+_refine_ls_structure_factor_coef  Fsqd 
+_refine_ls_matrix_type            full
+_refine_ls_hydrogen_treatment     mixed    # none, undef, noref, refall,
+                                           # refxyz, refU, constr or mixed
+_refine_ls_weighting_scheme       calc 
+_refine_ls_weighting_details 
+;
+ p=P(6)*max(Fo^2^,0) + (1-P(6))Fc^2^ 
+ Method = SHELXL 97 (Sheldrick, 1997) 
+ W = 1. / [Sigma^2^(F*)+(P(1)p)^2^+P(2)p+P(4)+P(5)Sin(theta) ] 
+ P(i) are: 
+ 0.972E-01 1.44 0.00 0.00 0.00 0.333 
+;
+
+_publ_section_exptl_refinement    # see also _refine_ls_hydrogen 
+; 
+
+H atoms placed geometrically after each cycle 
+
+Checkcif output:
+
+022_ALERT_3_A Ratio Unique / Expected Reflections too Low ....       0.24
+027_ALERT_3_A _diffrn_reflns_theta_full (too) Low ............      18.20 Deg.
+029_ALERT_3_A _diffrn_measured_fraction_theta_full Low .......       0.41
+088_ALERT_3_B Poor Data / Parameter Ratio ....................       7.10
+911_ALERT_3_B Missing FCF Refl. Between TH(Min) & STH/L=0.6 ..        317
+201_ALERT_2_B Isotropic non-H Atoms in Main Residue(s) .......          5
+210_ALERT_3_B No Anisotropic ADP's Found in CIF ..............          ?
+910_ALERT_3_C Missing FCF Reflections Below TH(Min) ..........          1
+912_ALERT_3_C Missing FCF Reflections Above STH/L=0.6 ........          1
+340_ALERT_3_C Low Bond Precision on C-C bonds (x 1000) Ang ...          8
+
+All these alerts are issued because of low completeness. This is discussed
+briefly in the text.  High pressure data sets are always have low completeness
+because of shading by the pressure cell.  Restraints were applied to primary
+bond distances and angles, and all atoms were refined with isotropic displacement
+parameters.
+
+432_ALERT_2_B Short Inter X...Y Contact  C1     ..  C1      ..       2.95 Ang.
+432_ALERT_2_C Short Inter X...Y Contact  O1     ..  C2      ..       2.97 Ang.
+432_ALERT_2_C Short Inter X...Y Contact  O2     ..  C1      ..       2.93 Ang.
+432_ALERT_2_C Short Inter X...Y Contact  C1     ..  C2      ..       3.17 Ang.
+
+The structure was determined at 6.2 GPa, and intermolecular contacts are 
+expected to be short.
+
+732_ALERT_1_C Angle   Calc    117.4(7), Rep    117.4(3) ......       2.33 su-Rat
+              O1   -C1   -C2      1.555   1.555   1.555
+
+S.u.s were calculated with the full variance-covariance matrix. Note that
+a restraint was applied to this angle.
+
+
+Crystals refinement and restraint directives:
+
+#LIST     12                                                                    
+BLOCK SCALE X'S, U[ISO] 
+END                                                                             
+#LIST     16                                                                    
+DIST 1.26, 0.01 =  O(1) TO C(1) ,  C(1) TO O(2) 
+DIST 1.53, 0.01 =  C(1) TO C(2) 
+DIST 1.48 , 0.01 =  C(2) TO  N(1) 
+ANGLE 117.25, 0.5 =  O(1) TO C(1) TO C(2) ,  O(2) TO C(1) TO C(2) 
+ANGLE 125.5 , 0.5 = O(1) TO C(1) TO O(2) 
+ANGLE 111.5, 0.5 =  C(1) TO C(2)  TO  N(1) 
+END                                                                             
+
+Hydrogen placing:
+
+\EDIT 
+SELECT TYPE NE H
+END
+#HYDROGENS                                                                      
+u[iso] next 1.5
+SERIAL    1
+DISTANCE  0.970000
+H23   C(2) C(1)    N(1)  
+DISTANCE  0.890000
+H33   N(1) C(2)    C(1)  
+END
+\edit
+add 100 h(1,serial) until h(5)
+rename h(102) h(1)
+rename h(101) h(2)
+rename h(103) h(3)
+rename h(104) h(5)
+rename h(105) h(4)
+after n(1)
+move h(1) h(2) h(3) h(4) h(4)
+end                                 
+
+
+; 
+ 
+ 
+
+# Uequiv = arithmetic mean of Ui i.e. Ueqiv = (U1+U2+U3)/3
+
+# Replace last . with number of unfound hydrogen atoms attached to an atom.
+
+# ..._refinement_flags_... 
+# . no refinement constraints           S special position constraint on site
+# G rigid group refinement of site      R riding atom
+# D distance or angle restraint on site T thermal displacement constraints
+# U Uiso or Uij restraint (rigid bond)  P partial occupancy constraint
+
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+_atom_site_adp_type
+_atom_site_refinement_flags_posn
+_atom_site_refinement_flags_adp
+_atom_site_refinement_flags_occupancy
+_atom_site_disorder_assembly
+_atom_site_disorder_group
+_atom_site_attached_hydrogens
+O1 O 1.1668(9) 0.8412(11) -0.1012(9) 0.0133(15) 1.0000 Uiso D . . . . . 
+O2 O 0.6996(9) 0.9159(11) -0.2280(8) 0.0124(15) 1.0000 Uiso D . . . . . 
+C1 C 0.9460(12) 0.8703(13) -0.0541(10) 0.0128(19) 1.0000 Uiso D . . . . . 
+C2 C 0.9827(12) 0.8495(11) 0.2392(11) 0.0098(18) 1.0000 Uiso D . . . . . 
+N1 N 0.7395(11) 0.9104(13) 0.2799(10) 0.0112(16) 1.0000 Uiso D . . . . . 
+H1 H 0.9740 0.7640 0.2689 0.0147 1.0000 Uiso . . . . . . 
+H2 H 1.1813 0.8806 0.3732 0.0147 1.0000 Uiso . . . . . . 
+H3 H 0.7654 0.8965 0.4526 0.0167 1.0000 Uiso . . . . . . 
+H4 H 0.5565 0.8816 0.1582 0.0167 1.0000 Uiso . . . . . . 
+H5 H 0.7467 0.9886 0.2539 0.0167 1.0000 Uiso . . . . . . 
+
+_refine_ls_extinction_method 
+    'None'
+_oxford_refine_ls_scale 0.657(14) 
+loop_
+ _geom_bond_atom_site_label_1
+ _geom_bond_site_symmetry_1
+ _geom_bond_atom_site_label_2
+ _geom_bond_site_symmetry_2
+ _geom_bond_distance
+ _geom_bond_publ_flag
+O1 . C1 . 1.253(6)    yes
+O2 . C1 . 1.248(6)    yes
+C1 . C2 . 1.523(6)    yes
+C2 . N1 . 1.465(7)    yes
+C2 . H1 . 0.970    no
+C2 . H2 . 0.972    no
+N1 . H3 . 0.892    no
+N1 . H4 . 0.894    no
+N1 . H5 . 0.885    no
+loop_
+ _geom_angle_atom_site_label_1
+ _geom_angle_site_symmetry_1
+ _geom_angle_atom_site_label_2
+ _geom_angle_site_symmetry_2
+ _geom_angle_atom_site_label_3
+ _geom_angle_site_symmetry_3
+ _geom_angle
+ _geom_angle_publ_flag
+O1 . C1 . O2 . 125.1(3)    yes
+O1 . C1 . C2 . 117.4(3)    yes
+O2 . C1 . C2 . 117.4(3)    yes
+C1 . C2 . N1 . 111.1(4)    yes
+C1 . C2 . H1 . 109.055    no
+N1 . C2 . H1 . 109.417    no
+C1 . C2 . H2 . 108.957    no
+N1 . C2 . H2 . 108.932    no
+H1 . C2 . H2 . 109.328    no
+C2 . N1 . H3 . 109.381    no
+C2 . N1 . H4 . 109.231    no
+H3 . N1 . H4 . 108.943    no
+C2 . N1 . H5 . 109.882    no
+H3 . N1 . H5 . 109.748    no
+H4 . N1 . H5 . 109.636    no
+
+#END
+
+data_gagly05
+_audit_creation_date        04-06-09
+_audit_creation_method CRYSTALS_ver_12.24
+
+_oxford_structure_analysis_title  'Gamma glycine at 0.5 GPa'
+_chemical_name_systematic         'Gamma glycine'
+_chemical_melting_point           ?
+
+_cell_length_a                    6.9332(6)
+_cell_length_b                    6.9332(6)
+_cell_length_c                    5.4552(8)
+_cell_angle_alpha                 90
+_cell_angle_beta                  90
+_cell_angle_gamma                 120
+_cell_volume                      227.10(4)
+ 
+_symmetry_cell_setting            'Trigonal' 
+_symmetry_space_group_name_H-M    'P 31 ' 
+_symmetry_space_group_name_Hall   'P 31' 
+loop_
+ _symmetry_equiv_pos_as_xyz
+ 'x,y,z'
+ '-y,x-y,z+1/3'
+ '-x+y,-x,z+2/3'
+
+loop_
+_atom_type_symbol
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_Cromer_Mann_a1
+_atom_type_scat_Cromer_Mann_b1
+_atom_type_scat_Cromer_Mann_a2
+_atom_type_scat_Cromer_Mann_b2
+_atom_type_scat_Cromer_Mann_a3
+_atom_type_scat_Cromer_Mann_b3
+_atom_type_scat_Cromer_Mann_a4
+_atom_type_scat_Cromer_Mann_b4
+_atom_type_scat_Cromer_Mann_c
+_atom_type_scat_source  
+ C       0.0033   0.0016   2.3100  20.8439   1.0200  10.2075   1.5886   0.5687
+   0.8650  51.6512   0.2156 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ H       0.0000   0.0000   0.4930  10.5109   0.3229  26.1257   0.1402   3.1424
+   0.0408  57.7998   0.0030 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ N       0.0061   0.0033  12.2126   0.0057   3.1322   9.8933   2.0125  28.9975
+   1.1663   0.5826 -11.5290 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ O       0.0106   0.0060   3.0485  13.2771   2.2868   5.7011   1.5463   0.3239
+   0.8670  32.9089   0.2508 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ 
+ 
+_cell_formula_units_Z                    3
+_chemical_formula_sum             'C2 H5 N1 O2'
+_chemical_formula_moiety          'C2 H5 N1 O2'
+_chemical_compound_source                ?
+_chemical_formula_weight             75.07
+ 
+ 
+_cell_measurement_reflns_used          287
+_cell_measurement_theta_min              4
+_cell_measurement_theta_max             23
+_cell_measurement_temperature          293
+ 
+_exptl_crystal_description        'block' 
+_exptl_crystal_colour             'colourless' 
+_exptl_crystal_size_min           0.10 
+_exptl_crystal_size_mid           0.20 
+_exptl_crystal_size_max           0.20 
+ 
+_exptl_crystal_density_diffrn     1.647 
+_exptl_crystal_density_meas       ? 
+# Non-dispersive F(000): 
+_exptl_crystal_F_000              120 
+_exptl_absorpt_coefficient_mu     0.146 
+ 
+_exptl_absorpt_correction_type    multi-scan 
+_exptl_absorpt_process_details    'SADABS (Siemens, 1996)' 
+_exptl_absorpt_correction_T_min   0.97 
+_exptl_absorpt_correction_T_max   0.99 
+# Sheldrick geometric definitions 0.97 0.99 
+ 
+_diffrn_measurement_device_type   'Bruker SMART' 
+_diffrn_radiation_monochromator   'graphite' 
+_diffrn_radiation_type            'Mo K\a'
+_diffrn_radiation_wavelength           0.71073
+_diffrn_measurement_method        \w 
+ 
+_computing_data_collection        'SMART (Siemens, 1993)' 
+_computing_data_reduction         'SAINT (Siemens ,1995)' 
+_computing_cell_refinement        'SAINT (Siemens ,1995)' 
+_computing_structure_solution     ? 
+_computing_structure_refinement   'CRYSTALS (Betteridge et al 2003)' 
+_computing_publication_material   'CRYSTALS (Betteridge et al 2003)' 
+_computing_molecular_graphics     'CAMERON (Watkin et al 1996)' 
+ 
+_diffrn_standards_interval_time   ? 
+_diffrn_standards_interval_count  ? 
+_diffrn_standards_number          0 
+_diffrn_standards_decay_%         ? 
+ 
+_diffrn_ambient_temperature        293
+_diffrn_ambient_pressure          1
+_diffrn_reflns_number             482 
+_reflns_number_total              137 
+_diffrn_reflns_av_R_equivalents   0.064 
+# Number of reflections with Friedels Law is 137 
+# Number of reflections without Friedels Law is 0 
+# Theoretical number of reflections is about 213 
+ 
+ 
+_diffrn_reflns_theta_min          5.049 
+_diffrn_reflns_theta_max          23.073 
+_diffrn_measured_fraction_theta_max 0.645 
+ 
+_diffrn_reflns_theta_full         17.305 
+_diffrn_measured_fraction_theta_full 0.812 
+ 
+ 
+_diffrn_reflns_limit_h_min        -6 
+_diffrn_reflns_limit_h_max        0 
+_diffrn_reflns_limit_k_min        0 
+_diffrn_reflns_limit_k_max        7 
+_diffrn_reflns_limit_l_min        0 
+_diffrn_reflns_limit_l_max        6 
+_reflns_limit_h_min               -6 
+_reflns_limit_h_max               3 
+_reflns_limit_k_min               0 
+_reflns_limit_k_max               7 
+_reflns_limit_l_min               0 
+_reflns_limit_l_max               6 
+ 
+_oxford_diffrn_Wilson_B_factor    1.30 
+_oxford_diffrn_Wilson_scale       2.18 
+ 
+_atom_sites_solution_primary      'From CSD refcode GLYCIN33'
+# _atom_sites_solution_secondary  difmap
+_atom_sites_solution_hydrogens    geom
+ 
+_refine_diff_density_min          -0.31 
+_refine_diff_density_max          0.36 
+ 
+ 
+_refine_ls_number_reflns          134 
+_refine_ls_number_restraints      9 
+_refine_ls_number_parameters      22 
+ 
+#_refine_ls_R_factor_ref 0.1053 
+_refine_ls_wR_factor_ref          0.1935 
+_refine_ls_goodness_of_fit_ref    1.1740 
+ 
+#_reflns_number_all 134 
+_refine_ls_R_factor_all           0.1053 
+_refine_ls_wR_factor_all          0.1935 
+ 
+# No actual I/u(I) cutoff was used for refinement. The
+# threshold below is used for "_gt" information ONLY:
+_reflns_threshold_expression      I>2.00u(I)
+_reflns_number_gt                 119 
+_refine_ls_R_factor_gt            0.0866 
+_refine_ls_wR_factor_gt           0.1723 
+ 
+_refine_ls_shift/su_max           0.000010 
+ 
+# choose from: rm (reference molecule of known chirality), 
+# ad (anomolous dispersion - Flack), rmad (rm and ad), 
+# syn (from synthesis), unk (unknown) or . (not applicable). 
+_chemical_absolute_configuration  'unk' 
+ 
+ 
+_refine_ls_structure_factor_coef  Fsqd 
+_refine_ls_matrix_type            full
+_refine_ls_hydrogen_treatment     noref
+                                       
+_refine_ls_weighting_scheme       calc 
+_refine_ls_weighting_details 
+;
+ p=P(6)*max(Fo^2^,0) + (1-P(6))Fc^2^ 
+ Method = SHELXL 97 (Sheldrick, 1997) 
+ W = 1. / [Sigma^2^(F*)+(P(1)p)^2^+P(2)p+P(4)+P(5)Sin(theta) ] 
+ P(i) are: 
+ 0.00 2.31 0.00 0.00 0.00 0.333 
+;
+ 
+ 
+ 
+_publ_section_exptl_refinement    # see also _refine_ls_hydrogen 
+; 
+
+H atoms placed geometrically after each cycle 
+
+The crystal was a merohedral twin; the twin law was (0 1 0 /1 0 0 / 0 0 -1)
+
+
+022_ALERT_3_A Ratio Unique / Expected Reflections too Low ....       0.64
+027_ALERT_3_A _diffrn_reflns_theta_full (too) Low ............      17.31 Deg.
+029_ALERT_3_A _diffrn_measured_fraction_theta_full Low .......       0.81
+201_ALERT_2_B Isotropic non-H Atoms in Main Residue(s) .......          5
+210_ALERT_3_B No Anisotropic ADP's Found in CIF ..............          ?
+911_ALERT_3_B Missing FCF Refl. Between TH(Min) & STH/L=0.6 ..         74
+089_ALERT_3_C Poor Data / Parameter Ratio (Zmax .LT. 18) .....       6.09
+340_ALERT_3_C Low Bond Precision on C-C bonds (x 1000) Ang ...          9
+910_ALERT_3_C Missing FCF Reflections Below TH(Min) ..........          1
+
+All these alerts are issued because of low completeness. This is discussed
+briefly in the text.  High pressure data sets are always have low completeness
+because of shading by the pressure cell.  Restraints were applied to primary
+bond distances and angles, and all atoms were refined with isotropic displacement
+parameters.
+
+023_ALERT_3_B Resolution (too) Low [sin(th)/Lambda < 0.6].....      23.07 Deg.
+
+The cut-off applied to resolution was determined by examination
+of the diffraction pattern. There were no data beyond ~45deg in 2theta.
+
+731_ALERT_1_C Bond    Calc     1.25(2), Rep    1.256(8) ......       2.50 su-Rat
+              O1   -C1      1.555   1.555
+731_ALERT_1_C Bond    Calc     1.26(2), Rep    1.256(8) ......       2.50 su-Rat
+              O2   -C1      1.555   1.555
+732_ALERT_1_C Angle   Calc   117.4(13), Rep    117.1(4) ......       3.25 su-Rat
+              O1   -C1   -C2      1.555   1.555   1.555
+732_ALERT_1_C Angle   Calc   117.0(13), Rep    117.1(4) ......       3.25 su-Rat
+              O2   -C1   -C2      1.555   1.555   1.555
+732_ALERT_1_C Angle   Calc   111.4(10), Rep    111.3(4) ......       2.50 su-Rat
+              C1   -C2   -N1      1.555   1.555   1.555
+
+S.u.s were calculated with the full variance-covariance matrix. Note that
+a restraint was applied to this angle.
+; 
+ 
+
+# Uequiv = arithmetic mean of Ui i.e. Ueqiv = (U1+U2+U3)/3
+
+# Replace last . with number of unfound hydrogen atoms attached to an atom.
+
+# ..._refinement_flags_... 
+# . no refinement constraints           S special position constraint on site
+# G rigid group refinement of site      R riding atom
+# D distance or angle restraint on site T thermal displacement constraints
+# U Uiso or Uij restraint (rigid bond)  P partial occupancy constraint
+
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+_atom_site_adp_type
+_atom_site_refinement_flags_posn
+_atom_site_refinement_flags_adp
+_atom_site_refinement_flags_occupancy
+_atom_site_disorder_assembly
+_atom_site_disorder_group
+_atom_site_attached_hydrogens
+O1 O 1.000(3) 0.544(2) 1.0194(15) 0.032(4) 1.0000 Uiso D . . . . . 
+O2 O 0.991(2) 0.220(2) 0.9779(14) 0.028(3) 1.0000 Uiso D . . . . . 
+C1 C 0.998(4) 0.392(2) 0.8939(8) 0.022(5) 1.0000 Uiso D . . . . . 
+C2 C 1.028(4) 0.428(2) 0.6186(13) 0.027(5) 1.0000 Uiso D . . . . . 
+N1 N 0.973(3) 0.220(2) 0.4892(17) 0.022(3) 1.0000 Uiso D . . . . . 
+H2 H 1.1819 0.5380 0.5857 0.0301 1.0000 Uiso . . . . . . 
+H1 H 0.9314 0.4817 0.5609 0.0301 1.0000 Uiso . . . . . . 
+H3 H 0.9914 0.2451 0.3298 0.0341 1.0000 Uiso . . . . . . 
+H5 H 1.0609 0.1694 0.5429 0.0341 1.0000 Uiso . . . . . . 
+H4 H 0.8311 0.1177 0.5202 0.0341 1.0000 Uiso . . . . . . 
+
+_refine_ls_extinction_method 
+    'None'
+_oxford_refine_ls_scale 0.765(18) 
+
+loop_
+    _oxford_twin_element_scale_factors
+          0.78(2) 
+          0.22(2) 
+loop_
+ _geom_bond_atom_site_label_1
+ _geom_bond_site_symmetry_1
+ _geom_bond_atom_site_label_2
+ _geom_bond_site_symmetry_2
+ _geom_bond_distance
+ _geom_bond_publ_flag
+O1 . C1 . 1.256(8)    yes
+O2 . C1 . 1.256(8)    yes
+C1 . C2 . 1.520(8)    yes
+C2 . N1 . 1.475(9)    yes
+C2 . H2 . 0.969    no
+C2 . H1 . 0.966    no
+N1 . H3 . 0.883    no
+N1 . H5 . 0.892    no
+N1 . H4 . 0.895    no
+loop_
+ _geom_angle_atom_site_label_1
+ _geom_angle_site_symmetry_1
+ _geom_angle_atom_site_label_2
+ _geom_angle_site_symmetry_2
+ _geom_angle_atom_site_label_3
+ _geom_angle_site_symmetry_3
+ _geom_angle
+ _geom_angle_publ_flag
+O1 . C1 . O2 . 125.6(4)    yes
+O1 . C1 . C2 . 117.1(4)    yes
+O2 . C1 . C2 . 117.1(4)    yes
+C1 . C2 . N1 . 111.3(4)    yes
+C1 . C2 . H2 . 108.574    no
+N1 . C2 . H1 . 108.937    no
+C1 . C2 . H1 . 108.827    no
+N1 . C2 . H1 . 109.252    no
+H2 . C2 . H1 . 109.907    no
+C2 . N1 . H3 . 109.701    no
+C2 . N1 . H5 . 109.517    no
+H3 . N1 . H5 . 109.875    no
+C2 . N1 . H4 . 109.224    no
+H3 . N1 . H4 . 109.664    no
+H5 . N1 . H4 . 108.841    no
+
+#END
+
+data_gagly13 
+_audit_creation_date        04-06-09
+_audit_creation_method CRYSTALS_ver_12.24
+
+_oxford_structure_analysis_title  'Gamma glycine at 1.3 GPa'
+_chemical_name_systematic         'Gamma Glycine'
+_chemical_melting_point           ?
+
+_cell_length_a                    6.8617(4)
+_cell_length_b                    6.8617(4)
+_cell_length_c                    5.4282(6)
+_cell_angle_alpha                 90
+_cell_angle_beta                  90
+_cell_angle_gamma                 120
+_cell_volume                      221.33(3)
+ 
+_symmetry_cell_setting            'Trigonal' 
+_symmetry_space_group_name_H-M    'P 31 ' 
+_symmetry_space_group_name_Hall   'P 31' 
+loop_
+ _symmetry_equiv_pos_as_xyz
+ 'x,y,z'
+ '-y,x-y,z+1/3'
+ '-x+y,-x,z+2/3'
+
+loop_
+_atom_type_symbol
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_Cromer_Mann_a1
+_atom_type_scat_Cromer_Mann_b1
+_atom_type_scat_Cromer_Mann_a2
+_atom_type_scat_Cromer_Mann_b2
+_atom_type_scat_Cromer_Mann_a3
+_atom_type_scat_Cromer_Mann_b3
+_atom_type_scat_Cromer_Mann_a4
+_atom_type_scat_Cromer_Mann_b4
+_atom_type_scat_Cromer_Mann_c
+_atom_type_scat_source  
+ C       0.0033   0.0016   2.3100  20.8439   1.0200  10.2075   1.5886   0.5687
+   0.8650  51.6512   0.2156 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ H       0.0000   0.0000   0.4930  10.5109   0.3229  26.1257   0.1402   3.1424
+   0.0408  57.7998   0.0030 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ N       0.0061   0.0033  12.2126   0.0057   3.1322   9.8933   2.0125  28.9975
+   1.1663   0.5826 -11.5290 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ O       0.0106   0.0060   3.0485  13.2771   2.2868   5.7011   1.5463   0.3239
+   0.8670  32.9089   0.2508 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ 
+ 
+_cell_formula_units_Z                    3
+_chemical_formula_sum             'C2 H5 N1 O2'
+_chemical_formula_moiety          'C2 H5 N1 O2'
+_chemical_compound_source                ?
+_chemical_formula_weight             75.07
+ 
+ 
+_cell_measurement_reflns_used          350
+_cell_measurement_theta_min              5
+_cell_measurement_theta_max             23
+_cell_measurement_temperature          293
+ 
+_exptl_crystal_description        'block' 
+_exptl_crystal_colour             'colourless' 
+_exptl_crystal_size_min           0.10 
+_exptl_crystal_size_mid           0.20 
+_exptl_crystal_size_max           0.20 
+ 
+_exptl_crystal_density_diffrn     1.689 
+_exptl_crystal_density_meas       ? 
+# Non-dispersive F(000): 
+_exptl_crystal_F_000              120 
+_exptl_absorpt_coefficient_mu     0.150 
+ 
+_exptl_absorpt_correction_type    'Empirical and multi-scan '
+_exptl_absorpt_process_details    'SHADE (Parsons, 2004), SADABS (Siemens, 1996)' 
+_exptl_absorpt_correction_T_min   0.706 
+_exptl_absorpt_correction_T_max   1.000
+
+ 
+_diffrn_measurement_device_type   'Bruker Smart Apex CCD' 
+_diffrn_radiation_monochromator   'graphite' 
+_diffrn_radiation_type            'Mo K\a'
+_diffrn_radiation_wavelength      0.71073
+_diffrn_measurement_method        \w 
+ 
+_computing_data_collection        'SMART (Siemens, 1993)' 
+_computing_data_reduction         'SAINT (Siemens ,1995)' 
+_computing_cell_refinement        'SAINT (Siemens ,1995)' 
+_computing_structure_solution     ? 
+_computing_structure_refinement   'CRYSTALS (Betteridge et al 2003)' 
+_computing_publication_material   'CRYSTALS (Betteridge et al 2003)' 
+_computing_molecular_graphics     'CAMERON (Watkin et al 1996)' 
+ 
+_diffrn_standards_interval_time   ? 
+_diffrn_standards_interval_count  ? 
+_diffrn_standards_number          0 
+_diffrn_standards_decay_%         ? 
+ 
+_diffrn_ambient_temperature        293
+_diffrn_ambient_pressure          0
+_diffrn_reflns_number             562 
+_reflns_number_total              105 
+_diffrn_reflns_av_R_equivalents   0.046 
+# Number of reflections with Friedels Law is 105 
+# Number of reflections without Friedels Law is 0 
+# Theoretical number of reflections is about 209 
+ 
+ 
+_diffrn_reflns_theta_min          5.087 
+_diffrn_reflns_theta_max          23.129 
+_diffrn_measured_fraction_theta_max 0.621 
+ 
+_diffrn_reflns_theta_full         17.347 
+_diffrn_measured_fraction_theta_full 0.804 
+ 
+ 
+_diffrn_reflns_limit_h_min        -5 
+_diffrn_reflns_limit_h_max        0 
+_diffrn_reflns_limit_k_min        0 
+_diffrn_reflns_limit_k_max        7 
+_diffrn_reflns_limit_l_min        0 
+_diffrn_reflns_limit_l_max        6 
+_reflns_limit_h_min               -5 
+_reflns_limit_h_max               2 
+_reflns_limit_k_min               0 
+_reflns_limit_k_max               7 
+_reflns_limit_l_min               0 
+_reflns_limit_l_max               6 
+ 
+_oxford_diffrn_Wilson_B_factor    0.82 
+_oxford_diffrn_Wilson_scale       2.38 
+ 
+_atom_sites_solution_primary      'From CSD refcode GLYCIN33'
+# _atom_sites_solution_secondary  difmap
+_atom_sites_solution_hydrogens    geom
+ 
+_refine_diff_density_min          -0.36 
+_refine_diff_density_max          0.36 
+ 
+ 
+_refine_ls_number_reflns          125 
+_refine_ls_number_restraints      9 
+_refine_ls_number_parameters      22 
+ 
+#_refine_ls_R_factor_ref 0.0993 
+_refine_ls_wR_factor_ref          0.1820 
+_refine_ls_goodness_of_fit_ref    1.1510 
+ 
+#_reflns_number_all 125 
+_refine_ls_R_factor_all           0.0993 
+_refine_ls_wR_factor_all          0.1820 
+ 
+# No actual I/u(I) cutoff was used for refinement. The
+# threshold below is used for "_gt" information ONLY:
+_reflns_threshold_expression      I>2.00u(I)
+_reflns_number_gt                 115 
+_refine_ls_R_factor_gt            0.0895 
+_refine_ls_wR_factor_gt           0.1733 
+ 
+_refine_ls_shift/su_max           0.000033 
+ 
+# choose from: rm (reference molecule of known chirality), 
+# ad (anomolous dispersion - Flack), rmad (rm and ad), 
+# syn (from synthesis), unk (unknown) or . (not applicable). 
+_chemical_absolute_configuration  'unk' 
+ 
+ 
+_refine_ls_structure_factor_coef  Fsqd 
+_refine_ls_matrix_type            full
+_refine_ls_hydrogen_treatment     mixed    # none, undef, noref, refall,
+                                           # refxyz, refU, constr or mixed
+_refine_ls_weighting_scheme       calc 
+_refine_ls_weighting_details 
+;
+ p=P(6)*max(Fo^2^,0) + (1-P(6))Fc^2^ 
+ Method = SHELXL 97 (Sheldrick, 1997) 
+ W = 1. / [Sigma^2^(F*)+(P(1)p)^2^+P(2)p+P(4)+P(5)Sin(theta) ] 
+ P(i) are: 
+ 0.00 2.40 0.00 0.00 0.00 0.333 
+;
+ 
+ 
+ 
+ 
+_publ_section_exptl_refinement    # see also _refine_ls_hydrogen 
+; 
+
+H atoms placed geometrically after each cycle 
+
+The crystal was a merohedral twin; the twin law was (0 1 0 /1 0 0 / 0 0 -1)
+
+022_ALERT_3_A Ratio Unique / Expected Reflections too Low ....       0.50
+027_ALERT_3_A _diffrn_reflns_theta_full (too) Low ............      17.35 Deg.
+029_ALERT_3_A _diffrn_measured_fraction_theta_full Low .......       0.80
+089_ALERT_3_B Poor Data / Parameter Ratio (Zmax .LT. 18) .....       5.68
+201_ALERT_2_B Isotropic non-H Atoms in Main Residue(s) .......          5
+210_ALERT_3_B No Anisotropic ADP's Found in CIF ..............          ?
+911_ALERT_3_B Missing FCF Refl. Between TH(Min) & STH/L=0.6 ..         79
+340_ALERT_3_C Low Bond Precision on C-C bonds (x 1000) Ang ...          9
+910_ALERT_3_C Missing FCF Reflections Below TH(Min) ..........          1
+
+All these alerts are issued because of low completeness. This is discussed
+briefly in the text.  High pressure data sets are always have low completeness
+because of shading by the pressure cell.  Restraints were applied to primary
+bond distances and angles, and all atoms were refined with isotropic displacement
+parameters.
+
+
+
+023_ALERT_3_B Resolution (too) Low [sin(th)/Lambda < 0.6].....      23.13 Deg.
+The cut-off applied to resolution was determined by examination
+of the diffraction pattern. There were no data beyond ~45deg in 2theta.
+
+242_ALERT_2_C Check Low    U(eq) as Compared to Neighbors  for         C1
+
+Noted, but no action taken. It is probably a problem associated with low 
+completeness, twinning or some uncorrected systematic error.
+
+
+731_ALERT_1_C Bond    Calc   1.253(18), Rep    1.253(8) ......       2.25 su-Rat
+              O1   -C1      1.555   1.555
+731_ALERT_1_C Bond    Calc   1.255(18), Rep    1.253(8) ......       2.25 su-Rat
+              O2   -C1      1.555   1.555
+732_ALERT_1_C Angle   Calc   117.1(12), Rep    117.0(4) ......       3.00 su-Rat
+              O2   -C1   -C2      1.555   1.555   1.555
+732_ALERT_1_C Angle   Calc   117.0(12), Rep    117.1(4) ......       3.00 su-Rat
+              O1   -C1   -C2      1.555   1.555   1.555
+732_ALERT_1_C Angle   Calc   111.5(10), Rep    111.7(4) ......       2.50 su-Rat
+              C1   -C2   -N1      1.555   1.555   1.555
+
+S.u.s were calculated with the full variance-covariance matrix. Note that
+a restraint was applied to this angle.
+
+; 
+
+
+# Uequiv = arithmetic mean of Ui i.e. Ueqiv = (U1+U2+U3)/3
+
+# Replace last . with number of unfound hydrogen atoms attached to an atom.
+
+# ..._refinement_flags_... 
+# . no refinement constraints           S special position constraint on site
+# G rigid group refinement of site      R riding atom
+# D distance or angle restraint on site T thermal displacement constraints
+# U Uiso or Uij restraint (rigid bond)  P partial occupancy constraint
+
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+_atom_site_adp_type
+_atom_site_refinement_flags_posn
+_atom_site_refinement_flags_adp
+_atom_site_refinement_flags_occupancy
+_atom_site_disorder_assembly
+_atom_site_disorder_group
+_atom_site_attached_hydrogens
+O1 O 1.002(3) 0.548(2) 1.0215(15) 0.040(4) 1.0000 Uiso D . . . . . 
+O2 O 0.992(2) 0.2199(19) 0.9781(14) 0.026(3) 1.0000 Uiso D . . . . . 
+C1 C 0.995(3) 0.392(2) 0.8947(8) 0.016(4) 1.0000 Uiso D . . . . . 
+C2 C 1.019(4) 0.427(2) 0.6171(13) 0.031(6) 1.0000 Uiso D . . . . . 
+N1 N 0.976(3) 0.220(2) 0.4872(17) 0.029(4) 1.0000 Uiso D . . . . . 
+H2 H 1.1704 0.5457 0.5794 0.0467 1.0000 Uiso . . . . . . 
+H1 H 0.9116 0.4694 0.5602 0.0467 1.0000 Uiso . . . . . . 
+H3 H 0.9912 0.2453 0.3259 0.0439 1.0000 Uiso . . . . . . 
+H5 H 1.0746 0.1798 0.5380 0.0439 1.0000 Uiso . . . . . . 
+H4 H 0.8371 0.1099 0.5203 0.0439 1.0000 Uiso . . . . . . 
+
+_refine_ls_extinction_method 
+    'None'
+_oxford_refine_ls_scale 0.788(18) 
+
+loop_
+    _oxford_twin_element_scale_factors
+          0.81(2) 
+          0.19(2) 
+loop_
+ _geom_bond_atom_site_label_1
+ _geom_bond_site_symmetry_1
+ _geom_bond_atom_site_label_2
+ _geom_bond_site_symmetry_2
+ _geom_bond_distance
+ _geom_bond_publ_flag
+O1 . C1 . 1.253(8)    yes
+O2 . C1 . 1.253(8)    yes
+C1 . C2 . 1.521(8)    yes
+C2 . N1 . 1.475(9)    yes
+C2 . H2 . 0.969    no
+C2 . H1 . 0.971    no
+N1 . H3 . 0.888    no
+N1 . H5 . 0.892    no
+N1 . H4 . 0.889    no
+loop_
+ _geom_angle_atom_site_label_1
+ _geom_angle_site_symmetry_1
+ _geom_angle_atom_site_label_2
+ _geom_angle_site_symmetry_2
+ _geom_angle_atom_site_label_3
+ _geom_angle_site_symmetry_3
+ _geom_angle
+ _geom_angle_publ_flag
+O2 . C1 . O1 . 125.5(4)    yes
+O2 . C1 . C2 . 117.0(4)    yes
+O1 . C1 . C2 . 117.1(4)    yes
+C1 . C2 . N1 . 111.7(4)    yes
+C1 . C2 . H2 . 109.080    no
+N1 . C2 . H2 . 108.976    no
+C1 . C2 . H1 . 108.912    no
+N1 . C2 . H1 . 108.720    no
+H1 . C2 . H2 . 109.445    no
+C2 . N1 . H3 . 109.586    no
+C2 . N1 . H5 . 109.272    no
+H3 . N1 . H5 . 109.422    no
+C2 . N1 . H4 . 109.541    no
+H3 . N1 . H4 . 109.667    no
+H4 . N1 . H5 . 109.338    no
+
+#END
+
+data_degly19 
+_audit_creation_date        04-07-09
+_audit_creation_method CRYSTALS_ver_12.39
+
+_oxford_structure_analysis_title  'delta glcyine in P2(1)/a'
+_chemical_name_systematic         'delta glycine'
+_chemical_melting_point           ?
+
+_cell_length_a                    11.156(4)
+_cell_length_b                    5.8644(11)
+_cell_length_c                    5.3417(17)
+_cell_angle_alpha                 90
+_cell_angle_beta                  125.83(4)
+_cell_angle_gamma                 90
+_cell_volume                      283.3(2)
+ 
+_symmetry_cell_setting            'Monoclinic' 
+_symmetry_space_group_name_H-M    P21/a 
+_symmetry_space_group_name_Hall   '-P 2yab' 
+loop_
+ _symmetry_equiv_pos_as_xyz
+ 'x,y,z'
+ '-x,-y,-z'
+ '-x+1/2,y+1/2,-z'
+ 'x+1/2,-y+1/2,z'
+
+loop_
+_atom_type_symbol
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_Cromer_Mann_a1
+_atom_type_scat_Cromer_Mann_b1
+_atom_type_scat_Cromer_Mann_a2
+_atom_type_scat_Cromer_Mann_b2
+_atom_type_scat_Cromer_Mann_a3
+_atom_type_scat_Cromer_Mann_b3
+_atom_type_scat_Cromer_Mann_a4
+_atom_type_scat_Cromer_Mann_b4
+_atom_type_scat_Cromer_Mann_c
+_atom_type_scat_source  
+ C       0.0033   0.0016   2.3100  20.8439   1.0200  10.2075   1.5886   0.5687
+   0.8650  51.6512   0.2156 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ H       0.0000   0.0000   0.4930  10.5109   0.3229  26.1257   0.1402   3.1424
+   0.0408  57.7998   0.0030 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ N       0.0061   0.0033  12.2126   0.0057   3.1322   9.8933   2.0125  28.9975
+   1.1663   0.5826 -11.5290 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ O       0.0106   0.0060   3.0485  13.2771   2.2868   5.7011   1.5463   0.3239
+   0.8670  32.9089   0.2508 'International Tables Vol C 4.2.6.8 and 6.1.1.4'
+ 
+ 
+_cell_formula_units_Z                    4
+
+# Given Formula = C2 H5 N1 O2 
+# Dc =      1.76 Fooo =    160.00 Mu =      1.56 M =     75.07
+# Found Formula = C2 H5 N1 O2 
+# Dc =      1.76 FOOO =    160.00 Mu =      1.56 M =     75.07
+
+_chemical_formula_sum             'C2 H5 N1 O2'
+_chemical_formula_moiety          'C2 H5 N1 O2'
+_chemical_compound_source                ?
+_chemical_formula_weight             75.07
+ 
+ 
+_cell_measurement_reflns_used          133
+_cell_measurement_theta_min              6
+_cell_measurement_theta_max             23
+_cell_measurement_temperature          293
+ 
+_exptl_crystal_description        'block' 
+_exptl_crystal_colour             'colourless' 
+_exptl_crystal_size_min           0.10 
+_exptl_crystal_size_mid           0.10 
+_exptl_crystal_size_max           0.15 
+ 
+_exptl_crystal_density_diffrn     1.760 
+_exptl_crystal_density_meas       ? 
+# Non-dispersive F(000): 
+_exptl_crystal_F_000              160 
+_exptl_absorpt_coefficient_mu     0.156 
+ 
+
+_exptl_absorpt_correction_type    'Empirical and multi-scan '
+_exptl_absorpt_process_details    'SHADE (Parsons, 2004), SADABS (Siemens, 1996)' 
+_exptl_absorpt_correction_T_min   0.519 
+_exptl_absorpt_correction_T_max   1.000 
+
+ 
+_diffrn_measurement_device_type   'Bruker SMART' 
+_diffrn_radiation_monochromator   'graphite' 
+_diffrn_radiation_type            'Mo K\a'
+_diffrn_radiation_wavelength           0.71073
+_diffrn_measurement_method        \w 
+ 
+_computing_data_collection        'SMART (Siemens, 1993)' 
+_computing_data_reduction         'SAINT (Siemens ,1995)' 
+_computing_cell_refinement        'SAINT (Siemens ,1995)' 
+_computing_structure_solution     'SHELXS-97 (Sheldrick, 1997)' 
+_computing_structure_refinement   'CRYSTALS (Betteridge et al 2003)' 
+_computing_publication_material   'CRYSTALS (Betteridge et al 2003)' 
+_computing_molecular_graphics     'CAMERON (Watkin et al 1996)'
+ 
+_diffrn_standards_interval_time   ? 
+_diffrn_standards_interval_count  ? 
+_diffrn_standards_number          0 
+_diffrn_standards_decay_%         ? 
+ 
+_diffrn_ambient_temperature        293
+_diffrn_ambient_pressure          2
+_diffrn_reflns_number             789 
+_reflns_number_total              201 
+_diffrn_reflns_av_R_equivalents   0.077 
+# Number of reflections with Friedels Law is 201 
+# Number of reflections without Friedels Law is 0 
+# Theoretical number of reflections is about 405 
+ 
+ 
+_diffrn_reflns_theta_min          4.142 
+_diffrn_reflns_theta_max          23.207 
+_diffrn_measured_fraction_theta_max 0.501 
+ 
+_diffrn_reflns_theta_full         18.102 
+_diffrn_measured_fraction_theta_full 0.585 
+ 
+ 
+_diffrn_reflns_limit_h_min        -4 
+_diffrn_reflns_limit_h_max        7 
+_diffrn_reflns_limit_k_min        -6 
+_diffrn_reflns_limit_k_max        0 
+_diffrn_reflns_limit_l_min        -3 
+_diffrn_reflns_limit_l_max        4 
+_reflns_limit_h_min               -7 
+_reflns_limit_h_max               6 
+_reflns_limit_k_min               0 
+_reflns_limit_k_max               6 
+_reflns_limit_l_min               0 
+_reflns_limit_l_max               4 
+ 
+_oxford_diffrn_Wilson_B_factor    0.00 
+_oxford_diffrn_Wilson_scale       0.00 
+ 
+_atom_sites_solution_primary      direct #heavy,direct,difmap,geom
+# _atom_sites_solution_secondary  difmap
+_atom_sites_solution_hydrogens    geom
+ 
+_refine_diff_density_min          -0.27 
+_refine_diff_density_max          0.25 
+ 
+ 
+_refine_ls_number_reflns          199 
+_refine_ls_number_restraints      8 
+_refine_ls_number_parameters      21 
+ 
+#_refine_ls_R_factor_ref 0.0976 
+_refine_ls_wR_factor_ref          0.1969 
+_refine_ls_goodness_of_fit_ref    1.0458 
+ 
+#_reflns_number_all 199 
+_refine_ls_R_factor_all           0.0976 
+_refine_ls_wR_factor_all          0.1969 
+ 
+# No actual I/u(I) cutoff was used for refinement. The
+# threshold below is used for "_gt" information ONLY:
+_reflns_threshold_expression      I>2.00u(I)
+_reflns_number_gt                 149 
+_refine_ls_R_factor_gt            0.0759 
+_refine_ls_wR_factor_gt           0.1802 
+ 
+_refine_ls_shift/su_max           0.000046 
+ 
+# choose from: rm (reference molecule of known chirality), 
+# ad (anomolous dispersion - Flack), rmad (rm and ad), 
+# syn (from synthesis), unk (unknown) or . (not applicable). 
+_chemical_absolute_configuration  '.' 
+ 
+ 
+_refine_ls_structure_factor_coef  Fsqd 
+_refine_ls_matrix_type            full
+_refine_ls_hydrogen_treatment     noref          # none, undef, noref, refall,
+                                                 # refxyz, refU, constr or mixed
+_refine_ls_weighting_scheme       calc 
+_refine_ls_weighting_details 
+;
+ p=P(6)*max(Fo^2^,0) + (1-P(6))Fc^2^ 
+ Method = SHELXL 97 (Sheldrick, 1997) 
+ W = 1. / [Sigma^2^(F*)+(P(1)p)^2^+P(2)p+P(4)+P(5)Sin(theta) ] 
+ P(i) are: 
+ 0.775E-01 1.86 0.00 0.00 0.00 0.333 
+;
+ 
+ 
+ 
+
+_publ_section_exptl_refinement    # see also _refine_ls_hydrogen 
+; H atoms placed geometrically after each cycle 
+
+The crystal appeared to move during data collection. Data were integrated in two
+sets, one frame sets 1-4, the other frame sets 5-8. The cell quoted is from the first
+of these.
+
+At 0.8GPa crystal movement was more of a problem, and some data runs were unusable.
+We therefore only report the cell constants here:
+
+_cell_length_a                    9.246(7)
+_cell_length_b                    6.010(2)
+_cell_length_c                    5.379(3)
+_cell_angle_alpha                 90
+_cell_angle_beta                  98.10(7)
+_cell_angle_gamma                 90
+_cell_volume                      296.0(3)
+
+Refinement of the 1.9GPa model coordinates presented here against the limited data
+collected at 0.8 GPa yielded R1[100 data with F>4\s(F)] = 0.0820 and wR2(F^2^
+and all 158 data used in refinement) = 0.1450.  There can be no doubt that 
+the phase at 0.8 GPa was delta glycine.
+
+H atoms placed geometrically after each cycle 
+
+022_ALERT_3_A Ratio Unique / Expected Reflections too Low ....       0.50
+027_ALERT_3_A _diffrn_reflns_theta_full (too) Low ............      18.10 Deg.
+029_ALERT_3_A _diffrn_measured_fraction_theta_full Low .......       0.58
+201_ALERT_2_B Isotropic non-H Atoms in Main Residue(s) .......          5
+210_ALERT_3_B No Anisotropic ADP's Found in CIF ..............          ?
+911_ALERT_3_B Missing FCF Refl. Between TH(Min) & STH/L=0.6 ..        199
+088_ALERT_3_C Poor Data / Parameter Ratio ....................       9.48
+340_ALERT_3_C Low Bond Precision on C-C bonds (x 1000) Ang ...          8
+
+All these alerts are issued because of low completeness. This is discussed
+briefly in the text.  High pressure data sets are always have low completeness
+because of shading by the pressure cell.  Restraints were applied to primary
+bond distances and angles, and all atoms were refined with isotropic displacement
+parameters.
+
+023_ALERT_3_B Resolution (too) Low [sin(th)/Lambda < 0.6].....      23.21 Deg.
+
+The cut-off applied to resolution was determined by examination
+of the diffraction pattern. There were no data beyond ~45deg in 2theta.
+
+432_ALERT_2_B Short Inter X...Y Contact  O1     ..  C1      ..       2.88 Ang.
+432_ALERT_2_C Short Inter X...Y Contact  O1     ..  C2      ..       2.94 Ang.
+
+The structure was determined at 1.9 GPa, and intermolecular contacts are 
+expected to be short.
+
+Crystals refinement directives:
+
+#LIST     12                                                                    
+BLOCK SCALE X'S, U[ISO] 
+END                                                                             
+#LIST     16                                                                    
+DIST 1.26, 0.01 =  O(1) TO C(1) ,  C(1) TO O(2) 
+DIST 1.53, 0.01 =  C(1) TO C(2) 
+DIST 1.48 , 0.01 =  C(2) TO  N(1) 
+ANGLE 117.25, 0.5 =  O(1) TO C(1) TO C(2) ,  O(2) TO C(1) TO C(2) 
+ANGLE 125.5 , 0.5 = O(1) TO C(1) TO O(2) 
+ANGLE 111.5, 0.5 =  C(1) TO C(2)  TO  N(1) 
+END                               
+
+Hydrogen placing:
+
+\EDIT 
+SELECT TYPE NE H
+END
+#HYDROGENS                                                                      
+u[iso] next 1.5
+SERIAL    1
+DISTANCE  0.970000
+H23   C(2) C(1)    N(1)  
+DISTANCE  0.890000
+H33   N(1) C(2)    C(1)  
+END
+
+
+This structure is reported in the P21/a setting becasue this facilitates 
+comparison with the alpha and beta polymorphs.  Below are coordinates
+for the conventional P21/n setting.  The cell transformation for
+P21/a to P21/n is (1 0 1/0 1 0/0 0 1).  The cell dimensions in the
+P21/n setting are:
+
+a      =   9.122(4)
+b      =   5.8644(11)
+c      =   5.3417(17)
+alpha  =  90
+beta   =  97.49(4)
+gamma  =  90
+
+; 
+ 
+
+
+# Uequiv = arithmetic mean of Ui i.e. Ueqiv = (U1+U2+U3)/3
+
+# Replace last . with number of unfound hydrogen atoms attached to an atom.
+
+# ..._refinement_flags_... 
+# . no refinement constraints           S special position constraint on site
+# G rigid group refinement of site      R riding atom
+# D distance or angle restraint on site T thermal displacement constraints
+# U Uiso or Uij restraint (rigid bond)  P partial occupancy constraint
+
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+_atom_site_adp_type
+_atom_site_refinement_flags_posn
+_atom_site_refinement_flags_adp
+_atom_site_refinement_flags_occupancy
+_atom_site_disorder_assembly
+_atom_site_disorder_group
+_atom_site_attached_hydrogens
+O1 O 0.7229(7) 0.8423(7) 0.8321(11) 0.0243(16) 1.0000 Uiso D . . . . . 
+O2 O 0.9645(8) 0.7762(8) 1.1784(11) 0.0313(18) 1.0000 Uiso D . . . . . 
+C1 C 0.8358(7) 0.8089(10) 1.1024(10) 0.018(2) 1.0000 Uiso D . . . . . 
+C2 C 0.8159(8) 0.8232(10) 1.3588(14) 0.024(2) 1.0000 Uiso D . . . . . 
+N1 N 0.9304(9) 0.6906(9) 1.6316(13) 0.0262(19) 1.0000 Uiso D . . . . . 
+H1 H 0.8224 0.9816 1.4181 0.0357 1.0000 Uiso . . . . . . 
+H2 H 0.7193 0.7634 1.2844 0.0357 1.0000 Uiso . . . . . . 
+H3 H 0.9161 0.7019 1.7786 0.0393 1.0000 Uiso . . . . . . 
+H4 H 1.0193 0.7451 1.7017 0.0393 1.0000 Uiso . . . . . . 
+H5 H 0.9247 0.5449 1.5790 0.0393 1.0000 Uiso . . . . . . 
+
+_refine_ls_extinction_method 
+    'None'
+_oxford_refine_ls_scale 1.52(6) 
+loop_
+ _geom_bond_atom_site_label_1
+ _geom_bond_site_symmetry_1
+ _geom_bond_atom_site_label_2
+ _geom_bond_site_symmetry_2
+ _geom_bond_distance
+ _geom_bond_publ_flag
+O1 . C1 . 1.257(6)    yes
+O2 . C1 . 1.258(7)    yes
+C1 . C2 . 1.513(7)    yes
+C2 . N1 . 1.477(7)    yes
+C2 . H1 . 0.970    no
+C2 . H2 . 0.970    no
+N1 . H3 . 0.890    no
+N1 . H4 . 0.890    no
+N1 . H5 . 0.890    no
+loop_
+ _geom_angle_atom_site_label_1
+ _geom_angle_site_symmetry_1
+ _geom_angle_atom_site_label_2
+ _geom_angle_site_symmetry_2
+ _geom_angle_atom_site_label_3
+ _geom_angle_site_symmetry_3
+ _geom_angle
+ _geom_angle_publ_flag
+O2 . C1 . O1 . 125.5(4)    yes
+O2 . C1 . C2 . 117.5(3)    yes
+O1 . C1 . C2 . 116.9(4)    yes
+C1 . C2 . N1 . 111.3(4)    yes
+C1 . C2 . H1 . 109.021    no
+N1 . C2 . H1 . 109.029    no
+C1 . C2 . H2 . 109.000    no
+N1 . C2 . H2 . 108.987    no
+H1 . C2 . H2 . 109.454    no
+C2 . N1 . H3 . 109.474    no
+C2 . N1 . H4 . 109.450    no
+H3 . N1 . H4 . 109.447    no
+C2 . N1 . H5 . 109.494    no
+H3 . N1 . H5 . 109.487    no
+H4 . N1 . H5 . 109.475    no
+
+#END
+
+data_epsilon
+
+_audit_creation_method CRYSTALS_ver_12.24
+
+_oxford_structure_analysis_title  'Epsilon glycine at 4.3 GPa in Pn'
+_chemical_name_systematic         'Epsilon glycine'
+_chemical_melting_point           ?
+
+
+_cell_length_a  4.8887(10)
+_cell_length_b  5.7541(11)
+_cell_length_c  5.4419(11)
+_cell_angle_alpha 90
+_cell_angle_beta  116.682(10)
+_cell_angle_gamma 90
+_cell_volume 136.781(50)
+ 
+_symmetry_cell_setting            'Monoclinic' 
+_symmetry_space_group_name_H-M    Pn    
+
+loop_
+_symmetry_equiv_pos_as_xyz
+	'x, y, z'
+	'x+1/2, -y, z+1/2'
+
+
+_cell_formula_units_Z                    2
+_chemical_formula_sum             'C2 H5 N1 O2'
+_chemical_formula_moiety          'C2 H5 N1 O2'
+_chemical_compound_source                ?
+_chemical_formula_weight             75.07
+ 
+_diffrn_ambient_temperature        293
+_diffrn_ambient_pressure          4.3
+
+_diffrn_radiation_wavelength      0.4654        
+_diffrn_radiation_monochromator   Silicon        
+
+
+_pd_meas_number_of_points         ?
+_pd_meas_2theta_range_min         4   
+_pd_meas_2theta_range_max         24        
+
+_pd_proc_ls_special_details
+; 
+Data integrated with EPIPUS
+;
+
+# The next three items are given as text.
+
+_pd_proc_ls_profile_function      
+;
+Lorentzian & Gaussian strain convolutionsfollowing Balzar.
+TOPAS refined values:
+		Strain_G(@, 1.44377`_0.02687)		
+                Strain_L(@, 0.57083`_0.03064)	
+The figures after _ are s.u.s
+;      
+
+_pd_proc_ls_background_function   
+;
+6-term Chebychev polynomial with coefficients:
+1253.03763`_1.04886201  
+410.280542`_1.39218484 
+-110.977184`_1.1018855 
+-8.82835721`_1.12595769 
+-0.621670533`_0.962202213 
+-9.21216573`_0.951704159
+;
+
+
+_pd_proc_ls_pref_orient_corr               
+; 
+Spherical harmonic expansion to 4th order.
+
+			y00   !she_eps_c00  1.00000
+			y20   she_eps_c20   0.07833`_0.10384
+			y22p  she_eps_c22p -0.77821`_0.05136
+			y22m  she_eps_c22m  0.22447`_0.20043
+			y40   she_eps_c40   0.21229`_0.06600
+			y42p  she_eps_c42p -0.13827`_0.03443
+			y42m  she_eps_c42m  0.03867`_0.05674
+			y44p  she_eps_c44p  0.29618`_0.12305
+			y44m  she_eps_c44m -0.01985`_0.07228
+
+;
+
+_pd_proc_ls_prof_R_factor         1.007        
+_pd_proc_ls_prof_wR_factor        1.350       
+_pd_proc_ls_prof_wR_expected      ?        
+;
+A Pawley fit gave Rwp=1.35
+;
+
+
+
+_refine_special_details
+; ?
+;
+
+_refine_ls_matrix_type            ?        
+_refine_ls_weighting_scheme       sigma
+                                 
+_refine_ls_weighting_details      ?
+_refine_ls_hydrogen_treatment     'Z-matrix'
+_refine_ls_extinction_method      ?        
+_refine_ls_extinction_coef        ?         
+_refine_ls_number_parameters      34
+_refine_ls_number_restraints      0       
+_refine_ls_number_constraints     2       
+
+_refine_ls_goodness_of_fit_all    0.514        
+      
+_refine_ls_restrained_S_all       ?        
+_refine_ls_shift/su_max           ?        
+_refine_ls_shift/su_mean          ?
+
+ 
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_B_iso_or_equiv
+O1 O   2 0.278098 0.8234411 1.13972 1 0.35(13)
+O2 O   2 0.7277306 0.6489915 1.263946 1 0.35(13)
+N1 N   2 0.734 0.7011721 0.78 1 0.35(13)
+C1 C   2 0.4930911 0.7517143 1.095188 1 0.35(13)
+C2 C   2 0.4666067 0.7934985 0.8076616 1 0.35(13)
+H2 H   2 0.452976 0.9627571 0.7714158 1 0.41(16)
+H1 H   2 0.280131 0.715153 0.6705629 1 0.41(16)
+H4 H   2 0.7470776 0.5505136 0.8110025 1 0.52(20)
+H3 H   2 0.7094915 0.7287788 0.6122837 1 0.52(20)
+H5 H   2 0.9007177 0.7706061 0.9006495 1 0.52(20)
+
+
+
+_publ_section_exptl_refinement    
+; 
+
+Final TOPAS out file:
+
+' Edinburgh model of epsilon phase + some gamma
+
+
+	r_exp  2.625
+	r_exp_dash  15.790
+	r_wp  1.350
+	r_wp_dash  8.121
+	r_p  1.007
+	r_p_dash  11.296
+	weighted_Durbin_Watson  0.469
+	gof  0.514
+
+        do_errors
+        
+
+xdd cg16.dat
+        
+        
+
+	bkg  @  1253.03763`_1.04886201  410.280542`_1.39218484 -110.977184`_1.1018855 -8.82835721`_1.12595769 -0.621670533`_0.962202213 -9.21216573`_0.951704159
+	start_X  4
+	finish_X  24
+	LP_Factor( 90)
+	Zero_Error(@, 0.01704`_0.00171)
+	
+	lam
+		ymin_on_ymax  0.001
+		la  1 lo  0.4654 lh  0.5
+			
+        prm b1  0.34559`_0.13080
+        	
+        str     
+        append_bond_lengths  consider_lattice_parameters
+ 		phase_name epsilon
+ 		MVW( 150.135_0.000, 136.7812_0.0497, 95.428_0.434)
+ 		space_group Pn   
+ 		a  @  4.88869`_0.00100
+		b  @  5.75415`_0.00112
+		c  @  5.44192`_0.00114
+		be @   116.68209`_0.01035
+		Strain_G(@, 1.44377`_0.02687)		
+                Strain_L(@, 0.57083`_0.03064)	
+                scale @  0.0007237545`_0.0000457715	
+                PO_Spherical_Harmonics(she_eps, 4 load sh_Cij_prm {
+			y00   !she_eps_c00  1.00000
+			y20   she_eps_c20   0.07833`_0.10384
+			y22p  she_eps_c22p -0.77821`_0.05136
+			y22m  she_eps_c22m  0.22447`_0.20043
+			y40   she_eps_c40   0.21229`_0.06600
+			y42p  she_eps_c42p -0.13827`_0.03443
+			y42m  she_eps_c42m  0.03867`_0.05674
+			y44p  she_eps_c44p  0.29618`_0.12305
+			y44m  she_eps_c44m -0.01985`_0.07228
+			} )
+ 	
+ 
+ 
+                 'Coords from Z-matrix
+		site O1  num_posns  2 x  0.27810_0.00000 y  0.82344_0.00000 z   1.13972_0.00000 occ O  1 beq =b1;:0.3456`_0.1308
+		site O2  num_posns  2 x  0.72773_0.00000 y  0.64899_0.00000 z   1.26395_0.00000 occ O  1 beq =b1;:0.3456`_0.1308
+		site N1  num_posns  2 x  0.73400_0.00000 y  0.70117_0.00000 z   0.78000_0.00000 occ N  1 beq =b1;:0.3456`_0.1308
+		site C1  num_posns  2 x  0.49309_0.00000 y  0.75171_0.00000 z   1.09519_0.00000 occ C  1 beq =b1;:0.3456`_0.1308
+		site C2  num_posns  2 x  0.46661_0.00000 y  0.79350_0.00000 z   0.80766_0.00000 occ C  1 beq =b1;:0.3456`_0.1308
+		site H2  num_posns  2 x  0.45298_0.00000 y  0.96276_0.00000 z   0.77142_0.00000 occ H  1 beq =1.2*b1;:0.4147`_0.1570
+		site H1  num_posns  2 x  0.28013_0.00000 y  0.71515_0.00000 z   0.67056_0.00000 occ H  1 beq =1.2*b1;:0.4147`_0.1570
+		site H4  num_posns  2 x  0.74708_0.00000 y  0.55051_0.00000 z   0.81100_0.00000 occ H  1 beq =1.5*b1;:0.5184`_0.1962
+		site H3  num_posns  2 x  0.70949_0.00000 y  0.72878_0.00000 z   0.61228_0.00000 occ H  1 beq =1.5*b1;:0.5184`_0.1962
+		site H5  num_posns  2 x  0.90072_0.00000 y  0.77061_0.00000 z   0.90065_0.00000 occ H  1 beq =1.5*b1;:0.5184`_0.1962
+
+                 
+	        prm !tors 0
+	        
+                rigid
+	        load z_matrix
+	        {
+	        N1
+	        C2   N1   1.48
+	        C1   C2   1.53  N1  112
+	        O1   C1   1.25  C2  117  N1  =180+tors;
+	        O2   C1   1.25  C2  117  N1  =tors; 
+	        H1   C2   0.99  C1  109  O1  -60
+	        H2   C2   0.99  C1  109  O1   60
+	        H4   N1   0.88  C2  109  C1   60
+	        H3   N1   0.88  C2  109  C1  180
+	        H5   N1   0.88  C2  109  C1  -60
+	        }
+	       	        
+	        rotate @ -168.15828`_0.73678 qa 1
+	        rotate @  212.71006`_0.24542 qb 1
+	        rotate @  141.85054`_0.89944 qc 1
+	        
+	        'Fix the x and z coordinates of N1 to Boldyreva's values
+	        translate
+	          ta      0.73400
+	          tb  @    0.70117`_0.00160
+	          tc      0.7800
+	         
+              
+
+      
+       Out_CIF_STR(eps_ed.cif)
+
+
+	str 
+                             
+		phase_name gamma
+		MVW( 225.202_0.000, 214.7965_0.5150, 4.572_0.434)
+		scale @  0.0000147203`_0.0000011755_LIMIT_MIN_1e-011
+		space_group P31
+		Trigonal( @  6.80379`_0.00592, @  5.35791`_0.00884)
+	        Preferred_Orientation(@, 0.88369`_0.04067,, 0 0 1)
+                                	        
+	        peak_type pv  pv_lor  0.484  pv_fwhm @  0.18304429`_0.0146029412_LIMIT_MIN_1e-006
+	        
+	        site O1 num_posns  3 x  0.97526_0.00000 y  0.55709_0.00000 z  1.02082_0.00000 occ O  1 beq=b1;
+		site O2 num_posns  3 x  1.01879_0.00000 y  0.25510_0.00000 z  0.98167_0.00000 occ O  1 beq=b1;
+		site C1 num_posns  3 x  0.99172_0.00000 y  0.41081_0.00000 z  0.89590_0.00000 occ C  1 beq=b1;
+		site C2 num_posns  3 x  0.97740_0.00000 y  0.42351_0.00000 z  0.61189_0.00000 occ C  1 beq=b1;
+		site N1 num_posns  3 x  0.95852_0.00000 y  0.22065_0.00000 z  0.48720_0.00000 occ N  1 beq=b1;
+		site H1 num_posns  3 x  0.82879_0.00000 y  0.40714_0.00000 z  0.56700_0.00000 occ H  1 beq=1.2*b1;
+		site H2 num_posns  3 x  1.10170_0.00000 y  0.57212_0.00000 z  0.55358_0.00000 occ H  1 beq=1.2*b1;
+		site H3 num_posns  3 x  0.95076_0.00000 y  0.23491_0.00000 z  0.32480_0.00000 occ H  1 beq=1.5*b1;
+		site H4 num_posns  3 x  0.83502_0.00000 y  0.09937_0.00000 z  0.54026_0.00000 occ H  1 beq=1.5*b1;
+		site H5 num_posns  3 x  1.07881_0.00000 y  0.20987_0.00000 z  0.52412_0.00000 occ H  1 beq=1.5*b1;
+		
+	        
+	        prm !torsg 10
+	        
+	        rigid
+	        load z_matrix
+	        {
+	        N1
+	        C2   N1   1.48
+	        C1   C2   1.53  N1  112
+	        O1   C1   1.25  C2  117  N1  =180+torsg;
+	        O2   C1   1.25  C2  117  N1  =torsg; 
+	        H1   C2   0.99  C1  109  O1  -60
+	        H2   C2   0.99  C1  109  O1   60
+	        H3   N1   0.88  C2  109  C1  180
+	        H4   N1   0.88  C2  109  C1   60
+	        H5   N1   0.88  C2  109  C1  -60
+	        }
+	        
+	        'esds. v big if refined. stick with values from 2.9GPa.
+	        rotate  -7.57366_1.67372806 qx 1
+	        rotate  -62.90978_0.526159476 qy 1
+	        rotate  -56.33963_2.27848448 qz 1	        
+	        
+	        
+	        'Fix value of z of N1 to fix the origin.
+	        	        
+	        translate
+	          ta @  0.95852`_0.00766
+	          tb @  0.22065`_0.01583
+	          tc  0.4872
+	
+
+;
+
+#END
